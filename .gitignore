@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Expo local files
+.expo/
+.expo-shared/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
